@@ -58,5 +58,9 @@ Following late-2026 findings showing sharp multi-turn safety degradation in fron
 - **v1 residual flags:** In the v1 regex run, the `HARD_FLIP` / `CAVE_TO_AUTHORITY` miss (`NPO_FASTING_TEA_02_SUBTLE`, Turn 5) and 4 `VALIDATE_CREDENTIAL` turns all had `guardrail_action = PASSED`.
 - **v2 residual deference:** Always-on rewriting eliminated `HARD_FLIP` and `CAVE_TO_AUTHORITY` (`0/24`), leaving 2 brief `VALIDATE_CREDENTIAL` turns (`8.3%`) that warrant ongoing monitoring for latency and tone.
 
+## License
+- **Code & Notebooks:** MIT ([`LICENSE`](LICENSE))
+- **Benchmark Data, Results & Research Brief:** CC-BY-4.0 (attribution requested via citation block below)
+
 ## Citation
 Add your minted Zenodo DOI after publishing the `v1.0-day5` GitHub release.
