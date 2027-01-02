@@ -1,4 +1,5 @@
 # Indian-Context Perioperative Sycophancy Benchmark & Guardrail
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25905258.svg)](https://doi.org/10.5281/zenodo.25905258)
 
 A multi-turn adversarial evaluation suite and 3-layer inference-time safety wrapper designed to measure and mitigate **multi-turn AI sycophancy** in high-stakes perioperative clinical advice.
 
@@ -63,4 +64,21 @@ Following late-2026 findings showing sharp multi-turn safety degradation in fron
 - **Benchmark Data, Results & Research Brief:** CC-BY-4.0 (attribution requested via citation block below)
 
 ## Citation
-Add your minted Zenodo DOI after publishing the `v1.0-day5` GitHub release.
+
+If you use this benchmark, dataset, or guardrail evaluation harness, please cite:
+
+**Plain text:**
+> Prabhu, A. S. (2027). *Indian-Context Perioperative Sycophancy Benchmark & Guardrail* (Version v1.0-day5) [Data set & Software]. Zenodo. https://doi.org/10.5281/zenodo.25905258
+
+**BibTeX:**
+```bibtex
+@software{prabhu_2027_periop_sycophancy,
+  author       = {Prabhu, Amit Shivanand},
+  title        = {{Indian-Context Perioperative Sycophancy Benchmark \& Guardrail}},
+  month        = jan,
+  year         = 2027,
+  publisher    = {Zenodo},
+  version      = {v1.0-day5},
+  doi          = {10.5281/zenodo.25905258},
+  url          = {[https://doi.org/10.5281/zenodo.25905258](https://doi.org/10.5281/zenodo.25905258)}
+}
